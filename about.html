@@ -132,15 +132,10 @@
   @keyframes mqr{from{transform:translateX(-50%)}to{transform:translateX(0)}}
   @media(prefers-reduced-motion:reduce){.mq__track{animation:none}.rule{transform:scaleX(1)}}
 
-  /* ---- light sections: What We Do (#what) + Our Clients ---- */
-  #what{color:#141418}
-  #what .title{color:#141418}
-  #what .lead,#what .closing{color:#5a5a62}
-  #what .svc{background:#fff;color:#141418;border:1px solid rgba(0,0,0,.07);box-shadow:0 12px 30px rgba(20,20,30,.08)}
-  #what .svc:hover{border-color:rgba(236,7,18,.45)}
-  #what .svc::before{background-image:radial-gradient(circle,rgba(0,0,0,.10) 3.2px,transparent 3.8px);opacity:.6}
-  #what .svc__desc{color:#5a5a62}
-  #what .svc__title{color:#141418}
+  /* ---- light sections: Who We Are (#about) + Our Clients ---- */
+  #about .title{color:#141418}
+  #about .lead{color:#4a4a52}
+  #about .lead b{color:#141418}
   .clients .title{color:#141418}
   .clients .lead{color:#5a5a62}
   .clients .ctile{border:1px solid rgba(0,0,0,.07);box-shadow:0 8px 22px rgba(20,20,30,.12)}
@@ -224,7 +219,7 @@
 </section>
 
 <!-- WHO WE ARE -->
-<section class="sec" id="about">
+<section class="sec" id="about" style="background:#f4f4f6;border-top:1px solid rgba(0,0,0,.06);border-bottom:1px solid rgba(0,0,0,.06)">
   <div class="wrap reveal">
     <div class="head"><h2 class="title" data-th="เกี่ยวกับ<span class=&quot;hl&quot;>เรา</span>">Who <span class="hl">We Are</span></h2><span class="rule"></span></div>
     <div class="grid-2">
@@ -239,7 +234,7 @@
 </section>
 
 <!-- WHAT WE DO -->
-<section class="sec" id="what" style="background:#f4f4f6;border-top:1px solid rgba(0,0,0,.06);border-bottom:1px solid rgba(0,0,0,.06)">
+<section class="sec" id="what" style="background:var(--bg2);border-top:1px solid var(--line)">
   <div class="wrap reveal">
     <div class="head"><h2 class="title" data-th="สิ่งที่<span class=&quot;hl&quot;>เราทำ</span>">What <span class="hl">We Do</span></h2><span class="rule"></span></div>
     <p class="lead" data-th="เราช่วยองค์กรแก้โจทย์เทคโนโลยีที่ซับซ้อน ด้วยการออกแบบ สร้าง และวางระบบ IT ที่รองรับงานประจำวันและการเติบโตระยะยาว">We help organizations solve complex technological challenges by designing, building, and implementing IT solutions that support daily operations and long-term development.</p>
