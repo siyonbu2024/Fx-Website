@@ -117,9 +117,9 @@
 
   /* clients marquee */
   .clients{padding:78px 0;background:#f4f4f6;border-top:1px solid rgba(0,0,0,.06);border-bottom:1px solid rgba(0,0,0,.06)}
-  .mq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);
+  .mq{overflow:hidden;padding:18px 0 32px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);
     mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
-  .mq+.mq{margin-top:16px}
+  .mq+.mq{margin-top:0}
   .mq__track{display:flex;width:max-content;will-change:transform}
   .mq__track--l{animation:mql 46s linear infinite}
   .mq__track--r{animation:mqr 52s linear infinite}
@@ -139,7 +139,6 @@
   #what .svc{background:#fff;color:#141418;border:1px solid rgba(0,0,0,.07);box-shadow:0 12px 30px rgba(20,20,30,.08)}
   #what .svc:hover{border-color:rgba(236,7,18,.45)}
   #what .svc::before{background-image:radial-gradient(circle,rgba(0,0,0,.10) 3.2px,transparent 3.8px);opacity:.6}
-  #what .svc__icon{background:var(--card)}
   #what .svc__desc{color:#5a5a62}
   #what .svc__title{color:#141418}
   .clients .title{color:#141418}
